@@ -86,12 +86,10 @@ fix stick.
 
 ## 📫 Contact
 
-Open to remote contract engagements and bug-bounty collaborations — the best way to
-reach me is through GitHub ([@sudocdhome](https://github.com/sudocdhome)).
+Open to remote contract engagements and bug-bounty collaborations:
 
-<!-- Contact links (add when ready — uncomment and replace):
-📧 Email: your@email.com · 💬 Telegram: @yourhandle · 🎮 Discord: yourhandle
--->
+- 💬 **Telegram:** [@armanaria1999](https://t.me/armanaria1999)
+- 🐙 **GitHub:** [@sudocdhome](https://github.com/sudocdhome)
 
 ---
 
